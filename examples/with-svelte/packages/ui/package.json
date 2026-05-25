@@ -31,12 +31,12 @@
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "@sveltejs/kit": "^2.36.1",
+    "@sveltejs/kit": "^2.61.1",
     "@sveltejs/package": "^2.5.0",
     "@sveltejs/vite-plugin-svelte": "^5.1.0",
     "eslint": "^9.38.0",
-    "svelte": "^5.38.0",
-    "svelte-check": "^4.3.0",
+    "svelte": "^5.55.9",
+    "svelte-check": "^4.4.8",
     "typescript": "5.9.2",
     "vite": "^6.3.2"
   }
